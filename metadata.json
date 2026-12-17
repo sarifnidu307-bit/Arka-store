@@ -1,0 +1,6 @@
+{
+  "name": "Phase Checker Pro",
+  "description": "Professional audio speaker polarity transmitter and real-time microphone phase impulse analyzer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
